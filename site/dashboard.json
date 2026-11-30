@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T15:29:31+00:00",
+  "generated": "2026-11-30T19:04:23+00:00",
   "products": [
     {
       "id": "30ff9a3866",
@@ -8,10 +8,10 @@
       "added": "2026-09-04T01:13:29+00:00",
       "target": null,
       "stats": {
-        "data_points": 91,
+        "data_points": 92,
         "currency": "AUD",
         "tracking_since": "2026-09-04T01:13:30+00:00",
-        "last_checked": "2026-11-29T15:29:21+00:00",
+        "last_checked": "2026-11-30T19:04:12+00:00",
         "current": 269.9,
         "previous": 269.9,
         "change_abs": 0.0,
@@ -34,7 +34,7 @@
           "min": 269.9,
           "max": 269.9,
           "avg": 269.9,
-          "n": 91
+          "n": 92
         },
         "trend": "flat",
         "series": [
@@ -492,6 +492,11 @@
             "date": "2026-11-29T15:29:21+00:00",
             "price": 269.9,
             "currency": "AUD"
+          },
+          {
+            "date": "2026-11-30T19:04:12+00:00",
+            "price": 269.9,
+            "currency": "AUD"
           }
         ]
       },
@@ -504,33 +509,33 @@
       "added": "2026-09-04T02:46:45+00:00",
       "target": null,
       "stats": {
-        "data_points": 39,
+        "data_points": 40,
         "currency": "USD",
         "tracking_since": "2026-09-04T02:46:59+00:00",
-        "last_checked": "2026-11-26T16:51:04+00:00",
-        "current": 1.09,
+        "last_checked": "2026-11-30T19:04:23+00:00",
+        "current": 15.0,
         "previous": 1.09,
-        "change_abs": 0.0,
-        "change_pct": 0.0,
+        "change_abs": 13.91,
+        "change_pct": 1276.15,
         "all_time_low": 0.94,
         "all_time_high": 106.99,
-        "average": 10.28,
-        "median": 1.09,
-        "stdev": 17.54,
-        "pct_above_all_time_low": 15.96,
+        "average": 10.4,
+        "median": 3.79,
+        "stdev": 17.34,
+        "pct_above_all_time_low": 1495.74,
         "is_all_time_low": false,
         "dropped_since_last": false,
         "window_30d": {
           "min": 1.09,
           "max": 15.0,
-          "avg": 4.76,
-          "n": 10
+          "avg": 5.69,
+          "n": 11
         },
         "window_90d": {
           "min": 0.94,
           "max": 106.99,
-          "avg": 10.28,
-          "n": 39
+          "avg": 10.4,
+          "n": 40
         },
         "trend": "rising",
         "series": [
@@ -728,10 +733,15 @@
             "date": "2026-11-26T16:51:04+00:00",
             "price": 1.09,
             "currency": "USD"
+          },
+          {
+            "date": "2026-11-30T19:04:23+00:00",
+            "price": 15.0,
+            "currency": "USD"
           }
         ]
       },
-      "last_error": "no price-shaped value found"
+      "last_error": null
     }
   ]
 }
