@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:46:34+00:00",
+  "generated": "2026-12-05T15:33:24+00:00",
   "products": [
     {
       "id": "30ff9a3866",
@@ -8,10 +8,10 @@
       "added": "2026-09-04T01:13:29+00:00",
       "target": null,
       "stats": {
-        "data_points": 95,
+        "data_points": 96,
         "currency": "AUD",
         "tracking_since": "2026-09-04T01:13:30+00:00",
-        "last_checked": "2026-12-04T14:46:22+00:00",
+        "last_checked": "2026-12-05T15:33:13+00:00",
         "current": 269.9,
         "previous": 269.9,
         "change_abs": 0.0,
@@ -512,6 +512,11 @@
             "date": "2026-12-04T14:46:22+00:00",
             "price": 269.9,
             "currency": "AUD"
+          },
+          {
+            "date": "2026-12-05T15:33:13+00:00",
+            "price": 269.9,
+            "currency": "AUD"
           }
         ]
       },
@@ -524,35 +529,35 @@
       "added": "2026-09-04T02:46:45+00:00",
       "target": null,
       "stats": {
-        "data_points": 43,
+        "data_points": 44,
         "currency": "USD",
         "tracking_since": "2026-09-04T02:46:59+00:00",
-        "last_checked": "2026-12-04T14:46:34+00:00",
+        "last_checked": "2026-12-05T15:33:24+00:00",
         "current": 1.09,
-        "previous": 15.0,
-        "change_abs": -13.91,
-        "change_pct": -92.73,
+        "previous": 1.09,
+        "change_abs": 0.0,
+        "change_pct": 0.0,
         "all_time_low": 0.94,
         "all_time_high": 106.99,
-        "average": 10.07,
+        "average": 9.87,
         "median": 1.09,
-        "stdev": 16.85,
+        "stdev": 16.71,
         "pct_above_all_time_low": 15.96,
         "is_all_time_low": false,
-        "dropped_since_last": true,
+        "dropped_since_last": false,
         "window_30d": {
           "min": 1.09,
           "max": 15.0,
-          "avg": 6.06,
-          "n": 13
+          "avg": 5.7,
+          "n": 14
         },
         "window_90d": {
           "min": 0.94,
           "max": 35.0,
-          "avg": 7.59,
-          "n": 41
+          "avg": 7.43,
+          "n": 42
         },
-        "trend": "rising",
+        "trend": "falling",
         "series": [
           {
             "date": "2026-09-04T02:46:59+00:00",
@@ -766,6 +771,11 @@
           },
           {
             "date": "2026-12-04T14:46:34+00:00",
+            "price": 1.09,
+            "currency": "USD"
+          },
+          {
+            "date": "2026-12-05T15:33:24+00:00",
             "price": 1.09,
             "currency": "USD"
           }
