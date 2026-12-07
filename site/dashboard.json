@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:37:04+00:00",
+  "generated": "2026-12-07T19:10:15+00:00",
   "products": [
     {
       "id": "30ff9a3866",
@@ -8,10 +8,10 @@
       "added": "2026-09-04T01:13:29+00:00",
       "target": null,
       "stats": {
-        "data_points": 97,
+        "data_points": 98,
         "currency": "AUD",
         "tracking_since": "2026-09-04T01:13:30+00:00",
-        "last_checked": "2026-12-06T15:36:55+00:00",
+        "last_checked": "2026-12-07T19:10:07+00:00",
         "current": 269.9,
         "previous": 269.9,
         "change_abs": 0.0,
@@ -522,6 +522,11 @@
             "date": "2026-12-06T15:36:55+00:00",
             "price": 269.9,
             "currency": "AUD"
+          },
+          {
+            "date": "2026-12-07T19:10:07+00:00",
+            "price": 269.9,
+            "currency": "AUD"
           }
         ]
       },
@@ -559,8 +564,8 @@
         "window_90d": {
           "min": 0.94,
           "max": 35.0,
-          "avg": 7.25,
-          "n": 41
+          "avg": 7.06,
+          "n": 40
         },
         "trend": "falling",
         "series": [
