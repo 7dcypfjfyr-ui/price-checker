@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:19:35+00:00",
+  "generated": "2026-12-09T20:49:47+00:00",
   "products": [
     {
       "id": "30ff9a3866",
@@ -8,10 +8,10 @@
       "added": "2026-09-04T01:13:29+00:00",
       "target": null,
       "stats": {
-        "data_points": 99,
+        "data_points": 100,
         "currency": "AUD",
         "tracking_since": "2026-09-04T01:13:30+00:00",
-        "last_checked": "2026-12-08T18:19:19+00:00",
+        "last_checked": "2026-12-09T20:49:37+00:00",
         "current": 269.9,
         "previous": 269.9,
         "change_abs": 0.0,
@@ -532,6 +532,11 @@
             "date": "2026-12-08T18:19:19+00:00",
             "price": 269.9,
             "currency": "AUD"
+          },
+          {
+            "date": "2026-12-09T20:49:37+00:00",
+            "price": 269.9,
+            "currency": "AUD"
           }
         ]
       },
@@ -544,19 +549,19 @@
       "added": "2026-09-04T02:46:45+00:00",
       "target": null,
       "stats": {
-        "data_points": 45,
+        "data_points": 46,
         "currency": "USD",
         "tracking_since": "2026-09-04T02:46:59+00:00",
-        "last_checked": "2026-12-08T18:19:35+00:00",
+        "last_checked": "2026-12-09T20:49:47+00:00",
         "current": 1.09,
         "previous": 1.09,
         "change_abs": 0.0,
         "change_pct": 0.0,
         "all_time_low": 0.94,
         "all_time_high": 106.99,
-        "average": 9.67,
+        "average": 9.49,
         "median": 1.09,
-        "stdev": 16.58,
+        "stdev": 16.44,
         "pct_above_all_time_low": 15.96,
         "is_all_time_low": false,
         "dropped_since_last": false,
@@ -569,7 +574,7 @@
         "window_90d": {
           "min": 0.94,
           "max": 35.0,
-          "avg": 6.71,
+          "avg": 6.36,
           "n": 40
         },
         "trend": "falling",
@@ -796,6 +801,11 @@
           },
           {
             "date": "2026-12-08T18:19:35+00:00",
+            "price": 1.09,
+            "currency": "USD"
+          },
+          {
+            "date": "2026-12-09T20:49:47+00:00",
             "price": 1.09,
             "currency": "USD"
           }
